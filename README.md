@@ -1,4 +1,4 @@
-# shop-demo — Spring Boot (Java 8) demo
+# shopping-cart — Spring Boot (Java 8) demo
 
 A small e-commerce backend: **5 services**, **6 JPA entities**, REST API, H2 in-memory database, sample data and tests.
 
@@ -13,7 +13,7 @@ A small e-commerce backend: **5 services**, **6 JPA entities**, REST API, H2 in-
 
 ```
 src/main/java/com/demo/shop
-├── ShopDemoApplication.java
+├── ShoppingCartApplication.java
 ├── entity/       Category, Product, Customer, Order, OrderItem, Payment (+ BaseEntity, enums)
 ├── repository/   Spring Data JPA repositories, one per entity
 ├── service/      CategoryService, ProductService, CustomerService, OrderService, PaymentService
@@ -44,10 +44,10 @@ src/main/java/com/demo/shop
 
 ```bash
 mvn clean package          # compiles and runs the tests
-mvn spring-boot:run        # or: java -jar target/shop-demo-1.0.0-SNAPSHOT.jar
+mvn spring-boot:run        # or: java -jar target/shopping-cart-1.0.0-SNAPSHOT.jar
 ```
 
-App: http://localhost:8080 · H2 console: http://localhost:8080/h2-console (JDBC URL `jdbc:h2:mem:shopdb`, user `sa`, no password) · Health: http://localhost:8080/actuator/health
+App: http://localhost:8080 · H2 console: http://localhost:8080/h2-console (JDBC URL `jdbc:h2:mem:shoppingcartdb`, user `sa`, no password) · Health: http://localhost:8080/actuator/health
 
 ## Try it
 
